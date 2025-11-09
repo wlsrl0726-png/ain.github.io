@@ -1,0 +1,4 @@
+시작메뉴 cmd 실행
+
+깃허브 웹사이트 접속
+https://github.com/
